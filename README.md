@@ -2,8 +2,6 @@
 
 A local dashboard for phone-number metadata, public-profile research and email verification. It integrates 20 tools with free access options and automatically runs the configured checks for the selected mode. The workspace streams results, keeps completed reports in the current browser and exports them to Excel.
 
-[Technical documentation](People and Phone Intelligence - Technical Documentation.docx)
-
 ## Run on Windows
 
 Open PowerShell in this directory. If the local Python environment is already installed, start with the last command. For a fresh copy, use Python 3.12 or later.
