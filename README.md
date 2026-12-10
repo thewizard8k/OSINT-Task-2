@@ -2,7 +2,7 @@
 
 A local dashboard for phone-number metadata, public-profile research and email verification. It integrates 20 tools with free access options and automatically runs the configured checks for the selected mode. The workspace streams results, keeps completed reports in the current browser and exports them to Excel.
 
-[Technical documentation](docs/People%20and%20Phone%20Intelligence%20-%20Technical%20Documentation.docx)
+[Technical documentation](People and Phone Intelligence - Technical Documentation.docx)
 
 ## Run on Windows
 
